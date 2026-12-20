@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" data-palette="sorbet">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brenden Kelly</title>
+  <meta name="description" content="Brenden Kelly — audit and accounting professional in San Francisco. Experience at Armanino, skills in Excel, Power BI and Alteryx, and personal finance-tool projects.">
+  <link rel="canonical" href="https://brendenkelly.com/">
+
+  <!-- Link previews (LinkedIn, iMessage, Slack…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brendenkelly.com/">
+  <meta property="og:title" content="Brenden Kelly">
+  <meta property="og:description" content="Audit & accounting professional who builds finance tools. Résumé, experience and projects.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#FBF7F0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    // Day/night follows the real sun over San Francisco: light from sunrise to sunset, dark otherwise.
+    // Runs before paint to avoid a flash; main.js re-checks every minute.
+    window.sfIsNight = function (t) {
+      var r = Math.PI / 180, lat = 37.7749 * r, lon = -122.4194, d = (t || Date.now()) / 864e5 - 10957.5;
+      var g = (357.529 + 0.98560028 * d) * r;
+      var L = (280.459 + 0.98564736 * d + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * r;
+      var e = (23.439 - 3.6e-7 * d) * r;
+      var ra = Math.atan2(Math.cos(e) * Math.sin(L), Math.cos(L)), dec = Math.asin(Math.sin(e) * Math.sin(L));
+      var ha = (280.46061837 + 360.98564736629 * d + lon) * r - ra;
+      var alt = Math.asin(Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(ha)) / r;
+      return alt < -0.833; // sun below the horizon
+    };
+    document.documentElement.dataset.theme = window.sfIsNight() ? "dark" : "light";
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="Brenden Kelly, back to the castle">
+        <span class="monogram" aria-hidden="true">BK</span>
+        <span class="brand-name">Brenden Kelly</span>
+      </a>
+      <nav class="nav" aria-label="Main"></nav>    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="castle-view" aria-label="Home"></section>
+    <div class="rooms"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner"></div>
+  </footer>
+
+  <dialog class="project-dialog" aria-labelledby="dlg-title"></dialog>
+
+  <noscript><p class="wrap">This site needs JavaScript to display. You can reach Brenden at brendenkelly224@gmail.com.</p></noscript>
+
+  <script src="content.js"></script>
+  <script src="castle.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
