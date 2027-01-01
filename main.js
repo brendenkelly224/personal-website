@@ -64,6 +64,22 @@
         </g>`;
       }).join("")}
     </svg>`,
+    globe: `<svg viewBox="0 0 320 180" aria-hidden="true">
+      <rect x="20" y="14" width="280" height="152" rx="14" class="ill-fill"/>
+      <circle cx="160" cy="90" r="60" class="ill-muted" opacity=".55"/>
+      <g fill="none" class="ill-line" stroke-width="1.2">
+        <circle cx="160" cy="90" r="60"/>
+        <ellipse cx="160" cy="90" rx="26" ry="60"/><ellipse cx="160" cy="90" rx="50" ry="60"/>
+        <path d="M100 90h120M108 60h104M108 120h104"/>
+      </g>
+      <path d="M138 64 L174 78 L188 106 L150 118 L132 96 Z M138 64 L188 106 M174 78 L150 118"
+        fill="none" class="ill-accent" stroke-width="1.8" stroke-linejoin="round"/>
+      <g class="ill-accent"><circle cx="138" cy="64" r="4"/><circle cx="174" cy="78" r="4"/><circle cx="188" cy="106" r="4"/><circle cx="150" cy="118" r="4"/><circle cx="132" cy="96" r="4"/></g>
+      <g class="ill-ink" stroke-width="1.6" stroke-linecap="round" fill="none">
+        <path d="M252 38v22"/><path d="M244 66l-8-6M244 72l-9 2M260 66l8-6M260 72l9 2"/>
+      </g>
+      <ellipse cx="252" cy="68" rx="8" ry="10" fill="currentColor"/>
+    </svg>`,
     default: `<svg viewBox="0 0 320 180" aria-hidden="true">
       <rect x="60" y="24" width="200" height="132" rx="14" class="ill-fill"/>
       <rect x="80" y="48" width="100" height="10" rx="5" class="ill-muted"/>

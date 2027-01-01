@@ -239,6 +239,39 @@ window.SITE = {
           text: "Rent tracking usually lives in a spreadsheet and a pile of texts. I wanted something that works like a clean ledger — every payment reconciled to a unit and a month — but that someone without an accounting background could use with confidence."
         }
       ]
+    },
+    {
+      slug: "geo-weaver",
+      title: "Geo Weaver",
+      tagline: "A daily geography game: every correct country sends a spider across a pixel globe, spinning a web as it goes.",
+      year: "2026",
+      status: "Personal project",
+      tint: "sky",
+      cover: "globe",
+      image: null,
+      tags: ["Game", "JavaScript", "d3-geo", "Python"],
+      links: [
+        { label: "View the code", url: "https://github.com/brendenkelly224/Geo-Weaver-Repo" }
+      ],
+      sections: [
+        {
+          heading: "How it plays",
+          text: "Everyone gets the same 30 questions each day, getting harder as you go. Each answer is one or more countries, and every correct one sends your spider crawling across a retro pixel globe to that country, leaving a strand of silk behind it. You have three lives; a wrong answer costs one and shows the correct answers."
+        },
+        {
+          heading: "Highlights",
+          list: [
+            "752 questions across six difficulty tiers, with most days' questions open-ended, so picking far-apart countries to grow a bigger web is part of the strategy.",
+            "No autocomplete: only exact country names count, but close misspellings get a \"Did you mean…?\" that never gives away the answer, and never cost a life.",
+            "A daily leaderboard ranked by countries woven, with total kilometres of silk as the tie-breaker.",
+            "Scores are hard to fake: the server rebuilds the day's puzzle, replays every guess and recomputes the distance itself."
+          ]
+        },
+        {
+          heading: "How it's built",
+          text: "The globe is drawn on a canvas with an orthographic d3-geo projection and Natural Earth map data. A small Python server with no dependencies serves the game and checks leaderboard scores."
+        }
+      ]
     }
   ]
 };
